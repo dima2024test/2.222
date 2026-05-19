@@ -4,7 +4,7 @@
         <name>Copy_1_of_Send_Slack</name>
         <label>Copy 1 of Send Slack</label>
         <locationX>1496</locationX>
-        <locationY>2050</locationY>
+        <locationY>1032</locationY>
         <actionName>slackPostMessage</actionName>
         <actionType>slackPostMessage</actionType>
         <connector>
@@ -41,7 +41,7 @@
         <name>Copy_2_of_Send_Slack</name>
         <label>Copy 2 of Send Slack</label>
         <locationX>1232</locationX>
-        <locationY>2050</locationY>
+        <locationY>1032</locationY>
         <actionName>slackPostMessage</actionName>
         <actionType>slackPostMessage</actionType>
         <connector>
@@ -78,7 +78,7 @@
         <name>Copy_3_of_Send_Slack</name>
         <label>Copy 3 of Send Slack</label>
         <locationX>1760</locationX>
-        <locationY>2050</locationY>
+        <locationY>1032</locationY>
         <actionName>slackPostMessage</actionName>
         <actionType>slackPostMessage</actionType>
         <connector>
@@ -115,7 +115,7 @@
         <name>Copy_4_of_Send_Slack</name>
         <label>Copy 4 of Send Slack</label>
         <locationX>2024</locationX>
-        <locationY>2050</locationY>
+        <locationY>1032</locationY>
         <actionName>slackPostMessage</actionName>
         <actionType>slackPostMessage</actionType>
         <connector>
@@ -153,7 +153,7 @@
         <name>h_058e69623b676eb72afea2a7414d63c8_PostPreLog</name>
         <label>Log After: Check Lead Source, Before: Copy 4 of Send Slack</label>
         <locationX>2024</locationX>
-        <locationY>1900</locationY>
+        <locationY>924</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -169,13 +169,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -236,7 +236,7 @@
         <name>h_1a95c7462037f967a1e48cc77bed99c1_PostLog</name>
         <label>Log After: Create Opps</label>
         <locationX>880</locationX>
-        <locationY>2500</locationY>
+        <locationY>1632</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <flowTransactionModel>CurrentTransaction</flowTransactionModel>
@@ -249,13 +249,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -316,7 +316,7 @@
         <name>h_1fb0cd1fdac84607aa161e1bd0bb5efa_PostPreLog</name>
         <label>Log After: Iterate Contacts, Before: Check Lead Source</label>
         <locationX>1496</locationX>
-        <locationY>1600</locationY>
+        <locationY>708</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -332,13 +332,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -399,7 +399,7 @@
         <name>h_2e8bddfe1e6a0f482d8f9d7e8212e927_PostPreLog</name>
         <label>Log After: Lead Source equals Purchased List, Before: Copy 3 of Send Slack</label>
         <locationX>1760</locationX>
-        <locationY>1000</locationY>
+        <locationY>924</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -415,13 +415,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -451,7 +451,7 @@
         <inputParameters>
             <name>operation</name>
             <value>
-                <stringValue>Decision Rule</stringValue>
+                <stringValue>Decision</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -481,8 +481,8 @@
         <description>Source:Copy_3_of_Send_Slack,1450,1760|Target:Iterate_Contacts,850,880</description>
         <name>h_5ad8db0931cfada4675c661e65923840_PostPreLog</name>
         <label>Log After: Copy 3 of Send Slack, Before: Iterate Contacts</label>
-        <locationX>880</locationX>
-        <locationY>2200</locationY>
+        <locationX>1760</locationX>
+        <locationY>1140</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -498,13 +498,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -564,8 +564,8 @@
         <description>Source:Copy_4_of_Send_Slack,1450,2024|Target:Iterate_Contacts,850,880</description>
         <name>h_702582e2af7313836884e40e56fd46c7_PostPreLog</name>
         <label>Log After: Copy 4 of Send Slack, Before: Iterate Contacts</label>
-        <locationX>880</locationX>
-        <locationY>2200</locationY>
+        <locationX>2024</locationX>
+        <locationY>1140</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -581,13 +581,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -648,7 +648,7 @@
         <name>h_8bd6f39cf928e447f83f4e044cc7673f_PostPreLog</name>
         <label>Log After: Scheduled Path 1, Before: Get Contacts</label>
         <locationX>880</locationX>
-        <locationY>400</locationY>
+        <locationY>276</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -664,13 +664,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -731,7 +731,7 @@
         <name>h_909c9bcd0fd53c40422179134a8c4232_PostPreLog</name>
         <label>Log After: Lead Source equals Partner Referral, Before: Copy 2 of Send Slack</label>
         <locationX>1232</locationX>
-        <locationY>1000</locationY>
+        <locationY>924</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -747,13 +747,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -783,7 +783,7 @@
         <inputParameters>
             <name>operation</name>
             <value>
-                <stringValue>Decision Rule</stringValue>
+                <stringValue>Decision</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -814,7 +814,7 @@
         <name>h_968f6c0d4e5577b62345c0a69d8849ea_PostPreLog</name>
         <label>Log After: Lead Source equals Phone Inquiry, Before: Copy 1 of Send Slack</label>
         <locationX>1496</locationX>
-        <locationY>1000</locationY>
+        <locationY>924</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -830,13 +830,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -866,7 +866,7 @@
         <inputParameters>
             <name>operation</name>
             <value>
-                <stringValue>Decision Rule</stringValue>
+                <stringValue>Decision</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -896,8 +896,8 @@
         <description>Source:Send_Slack,1450,968|Target:Iterate_Contacts,850,880</description>
         <name>h_9884a043edd6138d3fae9b59e17573d7_PostPreLog</name>
         <label>Log After: Send Slack, Before: Iterate Contacts</label>
-        <locationX>880</locationX>
-        <locationY>2200</locationY>
+        <locationX>968</locationX>
+        <locationY>1140</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -913,13 +913,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -980,7 +980,7 @@
         <name>h_b0e95a30184a6906aac0371c763e3be0_PostPreLog</name>
         <label>Log After: Lead Source equals Other, Before: Send Slack</label>
         <locationX>968</locationX>
-        <locationY>1000</locationY>
+        <locationY>924</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -996,13 +996,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1032,7 +1032,7 @@
         <inputParameters>
             <name>operation</name>
             <value>
-                <stringValue>Decision Rule</stringValue>
+                <stringValue>Decision</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1063,7 +1063,7 @@
         <name>h_b69f7832c305257655012369fa841f39_PostPreLog</name>
         <label>Log After: Iterate Contacts, Before: Create Opps</label>
         <locationX>880</locationX>
-        <locationY>1600</locationY>
+        <locationY>1416</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -1079,13 +1079,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1145,8 +1145,8 @@
         <description>Source:Copy_2_of_Send_Slack,1450,1232|Target:Iterate_Contacts,850,880</description>
         <name>h_c6253652155cbe3221d04dc473b82140_PostPreLog</name>
         <label>Log After: Copy 2 of Send Slack, Before: Iterate Contacts</label>
-        <locationX>880</locationX>
-        <locationY>2200</locationY>
+        <locationX>1232</locationX>
+        <locationY>1140</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -1162,13 +1162,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1228,8 +1228,8 @@
         <description>Source:Copy_1_of_Send_Slack,1450,1496|Target:Iterate_Contacts,850,880</description>
         <name>h_d979ea4447606d737f6dd9b3d1a57c67_PostPreLog</name>
         <label>Log After: Copy 1 of Send Slack, Before: Iterate Contacts</label>
-        <locationX>880</locationX>
-        <locationY>2200</locationY>
+        <locationX>1496</locationX>
+        <locationY>1140</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -1245,13 +1245,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1312,7 +1312,7 @@
         <name>h_fd65ec167f6cf08e1b7b26b8353c4082_PostPreLog</name>
         <label>Log After: Get Contacts, Before: Iterate Contacts</label>
         <locationX>880</locationX>
-        <locationY>1300</locationY>
+        <locationY>492</locationY>
         <actionName>TritonFlow</actionName>
         <actionType>apex</actionType>
         <connector>
@@ -1328,13 +1328,13 @@
         <inputParameters>
             <name>type</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>test</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
             <name>area</name>
             <value>
-                <stringValue>testd</stringValue>
+                <stringValue>est</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -1394,7 +1394,7 @@
         <name>Send_Slack</name>
         <label>Send Slack</label>
         <locationX>968</locationX>
-        <locationY>2050</locationY>
+        <locationY>1032</locationY>
         <actionName>slackPostMessage</actionName>
         <actionType>slackPostMessage</actionType>
         <connector>
@@ -1432,7 +1432,7 @@
         <name>Check_Lead_Source</name>
         <label>Check Lead Source</label>
         <locationX>1496</locationX>
-        <locationY>1750</locationY>
+        <locationY>816</locationY>
         <defaultConnector>
             <targetReference>h_058e69623b676eb72afea2a7414d63c8_PostPreLog</targetReference>
         </defaultConnector>
@@ -1504,7 +1504,7 @@
         <name>Iterate_Contacts</name>
         <label>Iterate Contacts</label>
         <locationX>880</locationX>
-        <locationY>1450</locationY>
+        <locationY>600</locationY>
         <collectionReference>Contacts</collectionReference>
         <iterationOrder>Asc</iterationOrder>
         <nextValueConnector>
@@ -1537,7 +1537,7 @@
         <name>Create_Opps</name>
         <label>Create Opps</label>
         <locationX>880</locationX>
-        <locationY>2350</locationY>
+        <locationY>1524</locationY>
         <connector>
             <targetReference>h_1a95c7462037f967a1e48cc77bed99c1_PostLog</targetReference>
         </connector>
@@ -1557,7 +1557,7 @@
         <name>Get_Contacts</name>
         <label>Get Contacts</label>
         <locationX>880</locationX>
-        <locationY>1150</locationY>
+        <locationY>384</locationY>
         <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
         <connector>
             <targetReference>h_fd65ec167f6cf08e1b7b26b8353c4082_PostPreLog</targetReference>
@@ -1567,7 +1567,7 @@
             <field>LeadSource</field>
             <operator>IsNull</operator>
             <value>
-                <booleanValue>false</booleanValue>
+                <booleanValue>true</booleanValue>
             </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>
@@ -1592,7 +1592,7 @@
         </scheduledPaths>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>Draft</status>
+    <status>Active</status>
     <textTemplates>
         <description>Pharos Flow Template for Log After: Copy 4 of Send Slack, Before: Iterate Contacts</description>
         <name>h_04fe5efa720921a56860f9d0d8076cb7_Pharos_Template</name>
@@ -1605,14 +1605,11 @@
 &lt;span&gt;slackConversationId = C08H87HV16W&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;slackMessage = LEad Source equals &lt;/span&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_702582e2af7313836884e40e56fd46c7_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1623,31 +1620,29 @@
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;Check Lead Source&lt;br&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: LEad_Source_equals_Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equals_Partner_Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Purchased_List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Outcome executed: Lead_Source_equal_Phone_Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
 
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_968f6c0d4e5577b62345c0a69d8849ea_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1658,31 +1653,29 @@
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;Check Lead Source&lt;br&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equals_Partner_Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Phone_Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Purchased_List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Outcome executed: LEad_Source_equals_Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
 
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_b0e95a30184a6906aac0371c763e3be0_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1697,14 +1690,11 @@
 &lt;span&gt;slackConversationId = C08H87HV16W&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;slackMessage = LEad Source equals &lt;/span&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_5ad8db0931cfada4675c661e65923840_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1715,22 +1705,22 @@
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;Check Lead Source&lt;br&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: LEad_Source_equals_Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equals_Partner_Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Phone_Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Purchased_List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Default outcome executed.&lt;/span&gt;&lt;br&gt;
@@ -1738,9 +1728,7 @@
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_058e69623b676eb72afea2a7414d63c8_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1751,31 +1739,29 @@
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;Check Lead Source&lt;br&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: LEad_Source_equals_Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equals_Partner_Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Phone_Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Outcome executed: Lead_Source_equal_Purchased_List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
 
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_2e8bddfe1e6a0f482d8f9d7e8212e927_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1789,9 +1775,7 @@
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_b69f7832c305257655012369fa841f39_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1805,14 +1789,12 @@
 &lt;span&gt;Name = null&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;StageName = null&lt;/span&gt;&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Result&lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Create_Opps} ({!Create_Opps})&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;Create_Opps ({!Create_Opps})&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_1a95c7462037f967a1e48cc77bed99c1_PostLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1827,14 +1809,11 @@
 &lt;span&gt;slackConversationId = C08H87HV16W&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;slackMessage = LEad Source equals &lt;/span&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_d979ea4447606d737f6dd9b3d1a57c67_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1845,31 +1824,29 @@
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;Check Lead Source&lt;br&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: LEad_Source_equals_Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Other&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Phone_Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Phone Inquiry&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Lead_Source_equal_Purchased_List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Purchased List&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;br/&gt;
 &lt;span&gt;Outcome executed: Lead_Source_equals_Partner_Referral&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;{! Iterate_Contacts.LeadSource} ({!Iterate_Contacts.LeadSource}) EqualTo Partner Referral&lt;/span&gt;&lt;br&gt;
 
 &lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_909c9bcd0fd53c40422179134a8c4232_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1884,9 +1861,7 @@
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_1fb0cd1fdac84607aa161e1bd0bb5efa_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1899,14 +1874,12 @@
 &lt;span&gt;LeadSource IsNull false&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;Store the values of these fields: &lt;/span&gt;&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Result&lt;/span&gt;&lt;br&gt;
-&lt;span&gt;\{!Get_Contacts} ({!Get_Contacts})&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;Get_Contacts ({!Get_Contacts})&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_fd65ec167f6cf08e1b7b26b8353c4082_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1921,14 +1894,11 @@
 &lt;span&gt;slackConversationId = C08H87HV16W&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;slackMessage = LEad Source equals &lt;/span&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_9884a043edd6138d3fae9b59e17573d7_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1943,14 +1913,11 @@
 &lt;span&gt;slackConversationId = C08H87HV16W&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;slackMessage = LEad Source equals &lt;/span&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_c6253652155cbe3221d04dc473b82140_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <textTemplates>
@@ -1968,8 +1935,8 @@ span,a {
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Flow Details&lt;/span&gt;&lt;br&gt;
 &lt;br&gt;&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Flow API Name: &lt;/span&gt;testnewmp__DY_RTflow_Decision&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Type: &lt;/span&gt;Flow&lt;/span&gt;&lt;br&gt;
-&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Version: &lt;/span&gt;4&lt;/span&gt;&lt;br&gt;
-&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Status: &lt;/span&gt;Active&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Version: &lt;/span&gt;5&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Status: &lt;/span&gt;Obsolete&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Org: &lt;/span&gt;{!$Organization.Id} ({!$Organization.Name})&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;br&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Flow Interview Details&lt;/span&gt;&lt;br&gt;
@@ -1988,9 +1955,7 @@ span,a {
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_8bd6f39cf928e447f83f4e044cc7673f_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
-
 &lt;/p&gt;</text>
     </textTemplates>
     <variables>

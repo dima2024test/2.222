@@ -4,8 +4,8 @@
     <assignments>
         <name>TEst_2</name>
         <label>TEst 2</label>
-        <locationX>176</locationX>
-        <locationY>323</locationY>
+        <locationX>522</locationX>
+        <locationY>117</locationY>
         <assignmentItems>
             <assignToReference>TestValue</assignToReference>
             <operator>Assign</operator>
@@ -29,7 +29,7 @@
     <processMetadataValues>
         <name>CanvasMode</name>
         <value>
-            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
         </value>
     </processMetadataValues>
     <processMetadataValues>
@@ -42,8 +42,8 @@
     <recordCreates>
         <name>Copy_1_of_Create_Opp</name>
         <label>Copy 1 of Create Opp</label>
-        <locationX>440</locationX>
-        <locationY>755</locationY>
+        <locationX>854</locationX>
+        <locationY>672</locationY>
         <inputAssignments>
             <field>CloseDate</field>
         </inputAssignments>
@@ -60,8 +60,8 @@
         <description>Test</description>
         <name>Create_Case</name>
         <label>Create Case</label>
-        <locationX>440</locationX>
-        <locationY>647</locationY>
+        <locationX>581</locationX>
+        <locationY>604</locationY>
         <connector>
             <targetReference>Copy_1_of_Create_Opp</targetReference>
         </connector>
@@ -80,8 +80,8 @@
     <recordCreates>
         <name>Create_Opp</name>
         <label>Create Opp</label>
-        <locationX>176</locationX>
-        <locationY>539</locationY>
+        <locationX>191</locationX>
+        <locationY>470</locationY>
         <faultConnector>
             <targetReference>Create_Case</targetReference>
         </faultConnector>
@@ -100,8 +100,8 @@
     <recordUpdates>
         <name>Update_Test</name>
         <label>Update Test</label>
-        <locationX>176</locationX>
-        <locationY>431</locationY>
+        <locationX>523</locationX>
+        <locationY>319</locationY>
         <connector>
             <targetReference>Create_Opp</targetReference>
         </connector>
@@ -114,8 +114,8 @@
         <inputReference>$Record</inputReference>
     </recordUpdates>
     <start>
-        <locationX>50</locationX>
-        <locationY>0</locationY>
+        <locationX>797</locationX>
+        <locationY>218</locationY>
         <connector>
             <targetReference>TEst_2</targetReference>
         </connector>
@@ -123,7 +123,7 @@
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>Active</status>
+    <status>Obsolete</status>
     <variables>
         <name>TestValue</name>
         <dataType>String</dataType>
