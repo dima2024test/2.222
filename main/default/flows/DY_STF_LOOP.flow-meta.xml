@@ -133,7 +133,7 @@
                 <leftValueReference>$User.UserRoleId</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
-                    <booleanValue>true</booleanValue>
+                    <booleanValue>false</booleanValue>
                 </rightValue>
             </conditions>
             <connector>
@@ -148,7 +148,7 @@
                 <leftValueReference>$User.UserRoleId</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
-                    <booleanValue>false</booleanValue>
+                    <booleanValue>true</booleanValue>
                 </rightValue>
             </conditions>
             <connector>
@@ -309,13 +309,15 @@
             <targetReference>Test_Decision</targetReference>
         </connector>
         <schedule>
+            <dayOfMonthToRun>0</dayOfMonthToRun>
             <frequency>Daily</frequency>
-            <startDate>2025-02-19</startDate>
-            <startTime>09:37:00.000Z</startTime>
+            <frequencyNumber>0</frequencyNumber>
+            <startDate>2026-04-30</startDate>
+            <startTime>10:00:00.000Z</startTime>
         </schedule>
         <triggerType>Scheduled</triggerType>
     </start>
-    <status>Obsolete</status>
+    <status>Active</status>
     <subflows>
         <name>Test_Subflow</name>
         <label>Test Subflow</label>

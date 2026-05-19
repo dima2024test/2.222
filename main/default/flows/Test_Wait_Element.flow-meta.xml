@@ -50,7 +50,7 @@
             <targetReference>Create_Opportunity</targetReference>
         </connector>
     </start>
-    <status>Active</status>
+    <status>Draft</status>
     <variables>
         <name>testvar</name>
         <dataType>SObject</dataType>

@@ -1,918 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
-    <actionCalls>
-        <description>Source:More,2350,565|Target:Createopp,2050,739</description>
-        <name>h_06a797bcf6ceaab53b8ed909f815c7bb_PostPreLog</name>
-        <label>Log After: More?, Before: Createopp</label>
-        <locationX>652</locationX>
-        <locationY>1450</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>Createopp</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: More?, Before: Createopp</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: More?, Before: Createopp</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Decision</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_501d5458a9e211402980a2dfa7f5140f_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Get_Accounts.FAULT,850,573|Target:Rollbacktest,550,968</description>
-        <name>h_18cdfedfdfc1232a9924cb734276aa6d_PostPreLog</name>
-        <label>Log After: Get Accounts, Before: Rollbacktest</label>
-        <locationX>770</locationX>
-        <locationY>700</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>Rollbacktest</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Get Accounts, Before: Rollbacktest</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Get Accounts, Before: Rollbacktest</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Record Lookup</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>WARNING</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_066800d2f6641de51d34b2c59d1958c8_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:TransformTest,1450,573|Target:AssignIds,1750,573</description>
-        <name>h_44a751ed03d604faf9191c5f96cbdd1c_PostPreLog</name>
-        <label>Log After: TransformTest, Before: AssignIds</label>
-        <locationX>573</locationX>
-        <locationY>1000</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>AssignIds</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: TransformTest, Before: AssignIds</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: TransformTest, Before: AssignIds</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Transform</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>FINER</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_cb90c659a981299945e09c314681bf57_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Start,250,446|Target:Get_Accounts,850,573</description>
-        <name>h_5c3ef1c6b6623970c82df3da26d9bd41_PostPreLog</name>
-        <label>Log After: Start, Before: Get Accounts</label>
-        <locationX>509</locationX>
-        <locationY>400</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>Get_Accounts</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Start, Before: Get Accounts</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Start, Before: Get Accounts</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Start</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>INFO</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_4aaf7d26018a615e4866e9458b80a20a_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Rollbacktest,550,968|Target:ErrorOO,850,968</description>
-        <name>h_63df186016b1a6356910067d50df794c_PostPreLog</name>
-        <label>Log After: Rollbacktest, Before: ErrorOO</label>
-        <locationX>968</locationX>
-        <locationY>550</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>ErrorOO</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Rollbacktest, Before: ErrorOO</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Rollbacktest, Before: ErrorOO</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Record Rollback</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>FINER</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_d6af7b767cb1d177637e2c1d7da1077a_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Toggle,2050,573|Target:More,2350,565</description>
-        <name>h_84aec7fec35b8a46c470d3704745941d_PostPreLog</name>
-        <label>Log After: Add more screen, Before: More?</label>
-        <locationX>569</locationX>
-        <locationY>1300</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>More</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Add more screen, Before: More?</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Add more screen, Before: More?</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Screen</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_87d9cf33a9461fb8deaf3a3984c6c352_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Account_Selection_Scree,1150,573|Target:TransformTest,1450,573</description>
-        <name>h_b1e983e183baeaccfafda3ce110041af_PostPreLog</name>
-        <label>Log After: Account Selection Scree, Before: TransformTest</label>
-        <locationX>573</locationX>
-        <locationY>850</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>TransformTest</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Account Selection Scree, Before: TransformTest</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Account Selection Scree, Before: TransformTest</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Screen</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_49a37fa6946505ade81419084469aaf1_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Createopp,2050,739|Target:null,0,0</description>
-        <name>h_bae50332d26a904cc06dc22b5156d1ec_PostLog</name>
-        <label>Log After: Createopp</label>
-        <locationX>739</locationX>
-        <locationY>1300</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Createopp</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Createopp</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Record Create</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_2173bfde538033d9f0ac8f9d2426869a_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:Get_Accounts,850,573|Target:Account_Selection_Scree,1150,573</description>
-        <name>h_bfd6de41f9878b921a56a92166737418_PostPreLog</name>
-        <label>Log After: Get Accounts, Before: Account Selection Scree</label>
-        <locationX>573</locationX>
-        <locationY>700</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>Account_Selection_Scree</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: Get Accounts, Before: Account Selection Scree</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: Get Accounts, Before: Account Selection Scree</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Record Lookup</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_854d8a4497afbc4b55f7bb1d67c6b31c_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:AssignIds,1750,573|Target:Toggle,2050,573</description>
-        <name>h_d2dfe99ce83c05fe3362343804732884_PostPreLog</name>
-        <label>Log After: AssignIds, Before: Add more screen</label>
-        <locationX>573</locationX>
-        <locationY>1150</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <connector>
-            <targetReference>Toggle</targetReference>
-        </connector>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: AssignIds, Before: Add more screen</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: AssignIds, Before: Add more screen</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Assignment</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>FINER</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_4c4508fcbbc02f4cf850bc9713e74e1a_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
-    <actionCalls>
-        <description>Source:ErrorOO,850,968|Target:null,0,0</description>
-        <name>h_f854c61fcf70ac4bd2bb8863172ae7e9_PostLog</name>
-        <label>Log After: ErrorOO</label>
-        <locationX>968</locationX>
-        <locationY>700</locationY>
-        <actionName>TritonFlow</actionName>
-        <actionType>apex</actionType>
-        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
-        <inputParameters>
-            <name>category</name>
-            <value>
-                <stringValue>Flow</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>type</name>
-            <value>
-                <stringValue>asdas</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>area</name>
-            <value>
-                <stringValue>asd</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>summary</name>
-            <value>
-                <stringValue>Log After: ErrorOO</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>details</name>
-            <value>
-                <stringValue>Executed: Log After: ErrorOO</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>interviewGUID</name>
-            <value>
-                <stringValue>{!$Flow.InterviewGuid}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>flowApiName</name>
-            <value>
-                <stringValue>testnewmp__DY_New_Screen_Flow-6</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>operation</name>
-            <value>
-                <stringValue>Screen</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>level</name>
-            <value>
-                <stringValue>DEBUG</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>stacktrace</name>
-            <value>
-                <stringValue>{!h_738e04598425eabc044068b7ee5d6ee9_Pharos_Template}</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>fullStacktrace</name>
-            <value>
-                <stringValue>{!Pharos_Full_Stacktrace}</stringValue>
-            </value>
-        </inputParameters>
-        <outputParameters>
-            <assignToReference>Pharos_Full_Stacktrace</assignToReference>
-            <name>fullStacktrace</name>
-        </outputParameters>
-    </actionCalls>
     <apiVersion>63.0</apiVersion>
     <assignments>
         <name>AssignIds</name>
         <label>AssignIds</label>
-        <locationX>573</locationX>
-        <locationY>1000</locationY>
+        <locationX>776</locationX>
+        <locationY>506</locationY>
         <assignmentItems>
             <assignToReference>IdsCollectioVar</assignToReference>
             <operator>Add</operator>
@@ -921,16 +14,16 @@
             </value>
         </assignmentItems>
         <connector>
-            <targetReference>h_d2dfe99ce83c05fe3362343804732884_PostPreLog</targetReference>
+            <targetReference>Toggle</targetReference>
         </connector>
     </assignments>
     <decisions>
         <name>More</name>
         <label>More?</label>
-        <locationX>565</locationX>
-        <locationY>1300</locationY>
+        <locationX>776</locationX>
+        <locationY>722</locationY>
         <defaultConnector>
-            <targetReference>h_06a797bcf6ceaab53b8ed909f815c7bb_PostPreLog</targetReference>
+            <targetReference>Createopp</targetReference>
         </defaultConnector>
         <defaultConnectorLabel>No</defaultConnectorLabel>
         <rules>
@@ -970,11 +63,8 @@
     <recordCreates>
         <name>Createopp</name>
         <label>Createopp</label>
-        <locationX>739</locationX>
-        <locationY>1150</locationY>
-        <connector>
-            <targetReference>h_bae50332d26a904cc06dc22b5156d1ec_PostLog</targetReference>
-        </connector>
+        <locationX>908</locationX>
+        <locationY>830</locationY>
         <inputAssignments>
             <field>CloseDate</field>
         </inputAssignments>
@@ -990,14 +80,14 @@
     <recordLookups>
         <name>Get_Accounts</name>
         <label>Get Accounts</label>
-        <locationX>573</locationX>
-        <locationY>550</locationY>
+        <locationX>776</locationX>
+        <locationY>182</locationY>
         <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
         <connector>
-            <targetReference>h_bfd6de41f9878b921a56a92166737418_PostPreLog</targetReference>
+            <targetReference>Account_Selection_Scree</targetReference>
         </connector>
         <faultConnector>
-            <targetReference>h_18cdfedfdfc1232a9924cb734276aa6d_PostPreLog</targetReference>
+            <targetReference>Rollbacktest</targetReference>
         </faultConnector>
         <object>Account</object>
         <outputReference>Test2</outputReference>
@@ -1010,13 +100,13 @@
     <screens>
         <name>Account_Selection_Scree</name>
         <label>Account Selection Scree</label>
-        <locationX>573</locationX>
-        <locationY>700</locationY>
+        <locationX>776</locationX>
+        <locationY>290</locationY>
         <allowBack>true</allowBack>
         <allowFinish>true</allowFinish>
         <allowPause>true</allowPause>
         <connector>
-            <targetReference>h_b1e983e183baeaccfafda3ce110041af_PostPreLog</targetReference>
+            <targetReference>TransformTest</targetReference>
         </connector>
         <fields>
             <name>Account22</name>
@@ -1066,14 +156,11 @@
     <screens>
         <name>ErrorOO</name>
         <label>ErrorOO</label>
-        <locationX>968</locationX>
-        <locationY>550</locationY>
+        <locationX>1172</locationX>
+        <locationY>398</locationY>
         <allowBack>true</allowBack>
         <allowFinish>true</allowFinish>
         <allowPause>true</allowPause>
-        <connector>
-            <targetReference>h_f854c61fcf70ac4bd2bb8863172ae7e9_PostLog</targetReference>
-        </connector>
         <fields>
             <name>Error</name>
             <fieldText>&lt;p&gt;&lt;strong style=&quot;font-size: 18px;&quot;&gt;Error Occured&lt;/strong&gt;&lt;/p&gt;</fieldText>
@@ -1085,13 +172,13 @@
     <screens>
         <name>Toggle</name>
         <label>Add more screen</label>
-        <locationX>573</locationX>
-        <locationY>1150</locationY>
+        <locationX>776</locationX>
+        <locationY>614</locationY>
         <allowBack>true</allowBack>
         <allowFinish>true</allowFinish>
         <allowPause>true</allowPause>
         <connector>
-            <targetReference>h_84aec7fec35b8a46c470d3704745941d_PostPreLog</targetReference>
+            <targetReference>More</targetReference>
         </connector>
         <fields>
             <name>Text2</name>
@@ -1110,13 +197,13 @@
         <showHeader>true</showHeader>
     </screens>
     <start>
-        <locationX>446</locationX>
+        <locationX>650</locationX>
         <locationY>48</locationY>
         <connector>
-            <targetReference>h_5c3ef1c6b6623970c82df3da26d9bd41_PostPreLog</targetReference>
+            <targetReference>Get_Accounts</targetReference>
         </connector>
     </start>
-    <status>Draft</status>
+    <status>Obsolete</status>
     <textTemplates>
         <description>Pharos Flow Template for Log After: Get Accounts, Before: Rollbacktest</description>
         <name>h_066800d2f6641de51d34b2c59d1958c8_Pharos_Template</name>
@@ -1193,7 +280,7 @@ span,a {
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Flow Details&lt;/span&gt;&lt;br&gt;
 &lt;br&gt;&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Flow API Name: &lt;/span&gt;testnewmp__DY_New_Screen_Flow&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Type: &lt;/span&gt;Flow&lt;/span&gt;&lt;br&gt;
-&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Version: &lt;/span&gt;6&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Version: &lt;/span&gt;1&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Status: &lt;/span&gt;Draft&lt;/span&gt;&lt;br&gt;
 &lt;span&gt;&lt;span style=&quot;font-weight:bold;&quot;&gt;Org: &lt;/span&gt;{!$Organization.Id} ({!$Organization.Name})&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
@@ -1240,6 +327,11 @@ span,a {
         <isViewedAsPlainText>true</isViewedAsPlainText>
         <text>&lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;More?&lt;br&gt;
+&lt;span&gt;Skipped this outcome because its conditions weren&apos;t met: Yes&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
+&lt;span&gt;\{!toggle2.value} ({!toggle2.value}) EqualTo true&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
+&lt;br/&gt;
 &lt;span&gt;Default outcome executed.&lt;/span&gt;&lt;br&gt;
 &lt;/p&gt;
 &lt;p&gt;
@@ -1308,6 +400,26 @@ span,a {
 &lt;/p&gt;
 &lt;p&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_84aec7fec35b8a46c470d3704745941d_PostPreLog&lt;br&gt;
+&lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
+
+&lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;
+
+&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <description>Pharos Flow Template for Log After: Yes, Before: Account Selection Scree</description>
+        <name>h_a6417cb4abdb72497b5b17b1d4fd3c2c_Pharos_Template</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>&lt;p&gt;
+&lt;span style=&quot;font-weight:bold;&quot;&gt;DECISION: &lt;/span&gt;More?&lt;br&gt;
+&lt;span&gt;Outcome executed: Yes&lt;/span&gt;&lt;br&gt;
+&lt;span&gt;Outcome conditions: &lt;/span&gt;&lt;br&gt;
+&lt;span&gt;\{!toggle2.value} ({!toggle2.value}) EqualTo true&lt;/span&gt;&lt;br&gt;
+
+&lt;span&gt;All conditions must be true (and)&lt;/span&gt;&lt;br&gt;
+&lt;/p&gt;
+&lt;p&gt;
+&lt;span style=&quot;font-weight:bold;&quot;&gt;(APEX): &lt;/span&gt;h_aa4d0cf32edf56e1e220434db59f208f_PostPreLog&lt;br&gt;
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Inputs:&lt;/span&gt;&lt;br&gt;
 
 &lt;span style=&quot;font-weight:bold;&quot;&gt;Outputs:&lt;/span&gt;&lt;br&gt;

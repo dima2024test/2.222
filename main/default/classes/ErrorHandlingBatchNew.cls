@@ -1,9 +1,9 @@
-global class ErrorHandlingBatchNew implements Database.Batchable<SObject> {
-    global Database.QueryLocator start(Database.BatchableContext BC) {
+public class ErrorHandlingBatchNew implements Database.Batchable<SObject> {
+    public Database.QueryLocator start(Database.BatchableContext BC) {
         return Database.getQueryLocator([SELECT Id FROM Account LIMIT 1]);
     }
 
-    global void execute(Database.BatchableContext BC, List<SObject> scope) {
+    public void execute(Database.BatchableContext BC, List<SObject> scope) {
         for (Integer k = 0; k < 1; k++) {
             executeLogic();
         }
@@ -20,7 +20,7 @@ global class ErrorHandlingBatchNew implements Database.Batchable<SObject> {
         }
     }
 
-    global void finish(Database.BatchableContext BC) {
+    public void finish(Database.BatchableContext BC) {
         System.debug('Test');
     }
 }
